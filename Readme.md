@@ -1,4 +1,4 @@
-# Agentic AI Travel Planner
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/537e3c9f-d35a-40d2-a52c-ab7ce29b175c" /># Agentic AI Travel Planner
 
 Ek AI travel planner jo flights, hotels, attractions, weather, aur budget ko jodkar ek trip itinerary banata hai. Ye LangChain-style tool calling agent ka use karta hai, jo Groq ke LLM se chalta hai.
 
@@ -84,3 +84,4 @@ python test_agent.py
 ## Tech stack
 
 Python, LangChain (tool calling), Groq LLM, Streamlit, Open-Meteo API.
+Quickdraw and YOLO practice change.
